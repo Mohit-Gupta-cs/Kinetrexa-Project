@@ -1,0 +1,639 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mohit Gupta — Frontend Engineer &amp; Interaction Designer</title>
+  <meta name="description" content="Mohit Gupta is a frontend engineer and interaction designer building fast, considered interfaces for product teams and startups." />
+  <meta name="keywords" content="frontend engineer, UI designer, interaction design, web developer portfolio, JavaScript, CSS" />
+  <meta name="author" content="Mohit Gupta" />
+  <meta name="theme-color" content="#0D1117" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Mohit Gupta — Frontend Engineer & Interaction Designer" />
+  <meta property="og:description" content="Interfaces engineered with the same care as the systems behind them." />
+  <meta property="og:type" content="website" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href="icon.png">
+</head>
+<body>
+
+  <!-- ============ SKIP LINK (ACCESSIBILITY) ============ -->
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- ============ HEADER / NAVBAR ============ -->
+  <header class="site-header" id="header">
+    <nav class="navbar" aria-label="Primary navigation">
+      <a href="#home" class="navbar__brand" aria-label="Mohit Gupta — home">
+        <span class="navbar__mark" aria-hidden="true">MG</span>
+        <span class="navbar__name">Mohit&nbsp;Gupta</span>
+      </a>
+
+      <ul class="navbar__links" id="navLinks">
+        <li><a href="#home" class="nav-link is-active" data-nav>Home</a></li>
+        <li><a href="#about" class="nav-link" data-nav>About</a></li>
+        <li><a href="#services" class="nav-link" data-nav>Services</a></li>
+        <li><a href="#skills" class="nav-link" data-nav>Skills</a></li>
+        <!-- <li><a href="#work" class="nav-link" data-nav>Upcoming Works</a></li> -->
+        <li><a href="#testimonials" class="nav-link" data-nav>Testimonials</a></li>
+        <li><a href="#contact" class="nav-link" data-nav>Contact</a></li>
+      </ul>
+
+      <div class="navbar__actions">
+        <button type="button" class="theme-toggle" id="themeToggle" aria-label="Switch to light theme" aria-pressed="false">
+          <svg class="theme-toggle__icon theme-toggle__icon--moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 1020.354 15.354z"/></svg>
+          <svg class="theme-toggle__icon theme-toggle__icon--sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+        </button>
+
+        <a href="#contact" class="btn btn--small btn--primary navbar__cta">Start a project</a>
+
+        <button type="button" class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+
+    <!-- ============ HERO SECTION ============ -->
+    <section class="hero" id="home" aria-label="Introduction">
+      <div class="hero__trace" aria-hidden="true">
+        <svg viewBox="0 0 1200 800" preserveAspectRatio="none" focusable="false">
+          <path id="tracePath" class="trace-path" d="M -50 620 L 180 620 L 260 540 L 520 540 L 600 460 L 600 260 L 700 160 L 1000 160 L 1080 80 L 1300 80" />
+          <circle class="trace-node" cx="180" cy="620" r="5" />
+          <circle class="trace-node" cx="600" cy="460" r="5" />
+          <circle class="trace-node" cx="700" cy="160" r="5" />
+          <circle class="trace-node" cx="1080" cy="80" r="5" />
+        </svg>
+      </div>
+
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <p class="eyebrow"><span class="eyebrow__dot" aria-hidden="true"></span>Available for freelance &amp; contract work</p>
+
+          <h1 class="hero__title">
+            Building interfaces that feel <em>inevitable.</em>
+          </h1>
+
+          <p class="hero__lead">
+            I'm Mohit — a frontend engineer and interaction designer who turns
+            complex product requirements into interfaces that load fast,
+            respond instantly, and hold up under real use.
+          </p>
+
+          <p class="hero__role" aria-live="off">
+            <span class="hero__role-prefix">Currently working as a</span>
+            <span class="typing" id="typingText" aria-hidden="true"></span>
+            <span class="sr-only" id="typingSr">Frontend Engineer, Interaction Designer, Design Systems Builder, Performance Nerd</span>
+            <span class="typing__cursor" aria-hidden="true"></span>
+          </p>
+
+          <div class="hero__actions">
+            <!-- <a href="#work" class="btn btn--primary">View upcoming works</a> -->
+            <a href="#contact" class="btn btn--ghost">Get in touch</a>
+          </div>
+
+          <dl class="hero__stats" aria-label="Career highlights">
+            <div class="hero__stat">
+              <dt class="sr-only">Years of experience</dt>
+              <dd class="counter" data-target="1" data-suffix="+">0</dd>
+              <p class="hero__stat-label">Years in the field</p>
+            </div>
+            <div class="hero__stat">
+              <dt class="sr-only">Projects shipped</dt>
+              <dd class="counter" data-target="2" data-suffix="">0</dd>
+              <p class="hero__stat-label">Products shipped</p>
+            </div>
+            <div class="hero__stat">
+              <dt class="sr-only">Client satisfaction rate</dt>
+              <dd class="counter" data-target="98" data-suffix="%">0</dd>
+              <p class="hero__stat-label">Client satisfaction</p>
+            </div>
+          </dl>
+        </div>
+
+        <div class="hero__panel">
+          <div class="glass-card hero__code-card">
+            <div class="hero__code-head">
+              <span class="dot dot--copper"></span><span class="dot dot--gold"></span><span class="dot dot--teal"></span>
+              <span class="hero__code-title">interface.tsx</span>
+            </div>
+            <pre class="hero__code-body"><code><span class="tok-key">const</span> <span class="tok-var">experience</span> = {
+  <span class="tok-prop">craft</span>: <span class="tok-str">"considered"</span>,
+  <span class="tok-prop">speed</span>: <span class="tok-str">"instant"</span>,
+  <span class="tok-prop">a11y</span>: <span class="tok-str">"always on"</span>,
+};
+
+<span class="tok-key">export default</span> <span class="tok-fn">ship</span>(experience);</code></pre>
+          </div>
+          <div class="glass-card hero__float-card hero__float-card--status" aria-hidden="true">
+            <span class="status-dot"></span> Deploy successful
+          </div>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-cue" aria-label="Scroll to About section">
+        <span class="scroll-cue__line"></span>
+        Scroll
+      </a>
+    </section>
+
+    <!-- ============ ABOUT SECTION ============ -->
+    <section class="about" id="about" aria-labelledby="about-heading">
+      <div class="container about__grid">
+        <div class="about__media">
+          <div class="about__frame glass-card">
+            <img
+              src="Mohitg.jpg"
+              alt="Mohit Gupta working at a desk with two monitors showing code and a design tool"
+              loading="lazy"
+              width="640"
+              height="760"
+              class="about__img"
+            />
+          </div>
+        </div>
+
+        <div class="about__content">
+          <p class="eyebrow"><span class="eyebrow__dot" aria-hidden="true"></span>About</p>
+          <h2 id="about-heading" class="section-title">
+            I think in components, <em>ship in systems.</em>
+          </h2>
+          <p class="about__text">
+            For the past one years I've partnered with founders and product
+            teams to design and build the front layer of their products —
+            the part people actually touch. My background sits at the
+            intersection of visual design and engineering, which means I
+            care as much about a button's cubic-bezier as I do about its
+            border radius.
+          </p>
+          <p class="about__text">
+            I work best on projects where craft is a differentiator: design
+            systems that need to scale, marketing sites that need to convert,
+            and product surfaces that need to feel fast even when the data
+            behind them isn't.
+          </p>
+
+          <ul class="about__facts" role="list">
+            <li class="about__fact">
+              <span class="about__fact-icon" aria-hidden="true">◆</span>
+              Design systems &amp; component libraries
+            </li>
+            <li class="about__fact">
+              <span class="about__fact-icon" aria-hidden="true">◆</span>
+              Performance-first engineering
+            </li>
+            <li class="about__fact">
+              <span class="about__fact-icon" aria-hidden="true">◆</span>
+              Motion &amp; micro-interaction design
+            </li>
+          </ul>
+
+          <a href="#contact" class="btn btn--primary">Let's work together</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SERVICES SECTION (BENTO GRID) ============ -->
+    <section class="services" id="services" aria-labelledby="services-heading">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow"><span class="eyebrow__dot" aria-hidden="true"></span>Services</p>
+          <h2 id="services-heading" class="section-title">Where I add the most value</h2>
+          <p class="section-lead">
+            Every engagement starts with the same question: what is this
+            interface actually for? The answer shapes everything that follows.
+          </p>
+        </div>
+
+        <div class="bento">
+          <article class="bento__card bento__card--large glass-card reveal">
+            <div class="bento__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M4 4h16v4H4zM4 10h10v10H4zM16 10h4v10h-4z"/></svg>
+            </div>
+            <h3 class="bento__title">Product &amp; Web App Interfaces</h3>
+            <p class="bento__text">
+              End-to-end interface builds for SaaS dashboards and internal
+              tools — from wireframe through production-ready, tested
+              components.
+            </p>
+          </article>
+
+          <article class="bento__card glass-card reveal">
+            <div class="bento__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M3 3v18h18M7 15l4-6 3 3 5-8"/></svg>
+            </div>
+            <h3 class="bento__title">Design Systems</h3>
+            <p class="bento__text">Token-based systems that keep design and code in sync as teams grow.</p>
+          </article>
+
+          <article class="bento__card glass-card reveal">
+            <div class="bento__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M13 2 3 14h7l-1 8 11-14h-7l1-6z"/></svg>
+            </div>
+            <h3 class="bento__title">Performance Audits</h3>
+            <p class="bento__text">Diagnosing and fixing what makes an interface feel slow, not just measuring it.</p>
+          </article>
+
+          <article class="bento__card glass-card reveal">
+            <div class="bento__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M12 2 2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+            </div>
+            <h3 class="bento__title">Marketing &amp; Landing Sites</h3>
+            <p class="bento__text">Conversion-minded sites with the polish of a brand launch.</p>
+          </article>
+
+          <article class="bento__card bento__card--wide glass-card reveal">
+            <div class="bento__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M9 18l-6-6 6-6M15 6l6 6-6 6"/></svg>
+            </div>
+            <h3 class="bento__title">Frontend Architecture Consulting</h3>
+            <p class="bento__text">
+              Advising engineering teams on component architecture, state
+              management, and build tooling for long-term maintainability.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SKILLS SECTION ============ -->
+    <section class="skills" id="skills" aria-labelledby="skills-heading">
+      <div class="container skills__grid">
+        <div class="skills__intro">
+          <p class="eyebrow"><span class="eyebrow__dot" aria-hidden="true"></span>Skills</p>
+          <h2 id="skills-heading" class="section-title">The stack, traced out</h2>
+          <p class="section-lead">
+            Every trace on this board is a tool I reach for often enough to
+            trust under deadline pressure.
+          </p>
+        </div>
+
+        <ul class="skill-meters" role="list">
+          <li class="skill-meter">
+            <div class="skill-meter__head">
+              <span class="skill-meter__name">HTML5 &amp; Semantic Markup</span>
+              <span class="skill-meter__value"><span class="counter" data-target="90" data-suffix="%">0</span></span>
+            </div>
+            <div class="skill-meter__track" role="progressbar" aria-valuenow="96" aria-valuemin="0" aria-valuemax="100" aria-label="HTML5 and semantic markup proficiency">
+              <span class="skill-meter__fill" data-width="96"></span>
+            </div>
+          </li>
+          <li class="skill-meter">
+            <div class="skill-meter__head">
+              <span class="skill-meter__name">CSS3 / Layout &amp; Animation</span>
+              <span class="skill-meter__value"><span class="counter" data-target="85" data-suffix="%">0</span></span>
+            </div>
+            <div class="skill-meter__track" role="progressbar" aria-valuenow="94" aria-valuemin="0" aria-valuemax="100" aria-label="CSS3 layout and animation proficiency">
+              <span class="skill-meter__fill" data-width="94"></span>
+            </div>
+          </li>
+          <li class="skill-meter">
+            <div class="skill-meter__head">
+              <span class="skill-meter__name">JavaScript (Vanilla)</span>
+              <span class="skill-meter__value"><span class="counter" data-target="80" data-suffix="%">0</span></span>
+            </div>
+            <div class="skill-meter__track" role="progressbar" aria-valuenow="92" aria-valuemin="0" aria-valuemax="100" aria-label="JavaScript proficiency">
+              <span class="skill-meter__fill" data-width="92"></span>
+            </div>
+          </li>
+          <li class="skill-meter">
+            <div class="skill-meter__head">
+              <span class="skill-meter__name">Generative AI Building</span>
+              <span class="skill-meter__value"><span class="counter" data-target="90" data-suffix="%">0</span></span>
+            </div>
+            <div class="skill-meter__track" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100" aria-label="React and component architecture proficiency">
+              <span class="skill-meter__fill" data-width="90"></span>
+            </div>
+          </li>
+          <li class="skill-meter">
+            <div class="skill-meter__head">
+              <span class="skill-meter__name">Accessibility &amp; Tools</span>
+              <span class="skill-meter__value"><span class="counter" data-target="88" data-suffix="%">0</span></span>
+            </div>
+            <div class="skill-meter__track" role="progressbar" aria-valuenow="88" aria-valuemin="0" aria-valuemax="100" aria-label="Accessibility and WCAG proficiency">
+              <span class="skill-meter__fill" data-width="88"></span>
+            </div>
+          </li>
+          <li class="skill-meter">
+            <div class="skill-meter__head">
+              <span class="skill-meter__name">Design Tooling (Figma)</span>
+              <span class="skill-meter__value"><span class="counter" data-target="85" data-suffix="%">0</span></span>
+            </div>
+            <div class="skill-meter__track" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100" aria-label="Figma design tooling proficiency">
+              <span class="skill-meter__fill" data-width="85"></span>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ PORTFOLIO / PROJECTS SECTION ============ -->
+    <section class="work" id="work" aria-labelledby="work-heading">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow"><span class="eyebrow__dot" aria-hidden="true"></span>Works</p>
+          <h2 id="work-heading" class="section-title">works worth a closer look</h2>
+        </div>
+
+        <div class="filter-bar" role="tablist" aria-label="Filter projects by category">
+          <button class="filter-btn is-active" role="tab" aria-selected="true" data-filter="all">All</button>
+          <button class="filter-btn" role="tab" aria-selected="false" data-filter="product">Product</button>
+          <button class="filter-btn" role="tab" aria-selected="false" data-filter="marketing">Marketing</button>
+          <button class="filter-btn" role="tab" aria-selected="false" data-filter="systems">Design Systems</button>
+        </div>
+
+        <div class="project-grid" id="projectGrid">
+          <article class="project-card glass-card reveal" data-category="product">
+            <div class="project-card__media">
+              <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=640&h=480&fit=crop&auto=format" alt="Dashboard interface for the Northwind analytics platform, shown on a laptop" loading="lazy" width="640" height="480" />
+            </div>
+            <div class="project-card__body">
+              <p class="project-card__tag">Adoption · Analytics</p>
+              <h3 class="project-card__title">Pet Adoption Analytics</h3>
+              <p class="project-card__text">A real-time metrics dashboard rebuilt for a 40% faster time-to-interactive.</p>
+              <a href="#" class="project-card__link">View case study <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+
+          <article class="project-card glass-card reveal" data-category="marketing">
+            <div class="project-card__media">
+              <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=640&h=480&fit=crop&auto=format" alt="Marketing landing page for the Fielder outdoor gear brand" loading="lazy" width="640" height="480" />
+            </div>
+            <div class="project-card__body">
+              <p class="project-card__tag">Upcoming work</p>
+              <h3 class="project-card__title">Marketing Site</h3>
+              <p class="project-card__text">A launch site with scroll-driven storytelling for an outdoor gear brand.</p>
+              <a href="#" class="project-card__link">View case study <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+
+          <article class="project-card glass-card reveal" data-category="systems">
+            <div class="project-card__media">
+              <img src="https://images.unsplash.com/photo-1558655146-d09347e92766?w=640&h=480&fit=crop&auto=format" alt="Component library and design tokens documentation for the Atlas design system" loading="lazy" width="640" height="480" />
+            </div>
+            <div class="project-card__body">
+              <p class="project-card__tag">Designing tool</p>
+              <h3 class="project-card__title">Figma Design System</h3>
+              <p class="project-card__text">A token-driven component library shared across five product teams.</p>
+              <a href="#" class="project-card__link">View case study <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+
+          <article class="project-card glass-card reveal" data-category="product">
+            <div class="project-card__media">
+              <img src="https://images.unsplash.com/photo-1526378722484-bd91ca387e72?w=640&h=480&fit=crop&auto=format" alt="Mobile-first onboarding flow for the Ledgerly finance app" loading="lazy" width="640" height="480" />
+            </div>
+            <div class="project-card__body">
+              <p class="project-card__tag">Product · Collection</p>
+              <h3 class="project-card__title">Tools Hub</h3>
+              <p class="project-card__text">A five-step onboarding flow that cut drop-off by a third.</p>
+              <a href="#" class="project-card__link">View case study <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+
+          <!-- <article class="project-card glass-card reveal" data-category="marketing">
+            <div class="project-card__media">
+              <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?w=640&h=480&fit=crop&auto=format" alt="Editorial homepage design for the Halcyon media publication" loading="lazy" width="640" height="480" />
+            </div>
+            <div class="project-card__body">
+              <p class="project-card__tag">Upcoming work</p>
+              <h3 class="project-card__title">Halcyon Journal</h3>
+              <p class="project-card__text">A typography-forward homepage for an independent media publication.</p>
+              <a href="#" class="project-card__link">View case study <span aria-hidden="true">→</span></a>
+            </div>
+          </article> -->
+
+          <article class="project-card glass-card reveal" data-category="systems">
+            <div class="project-card__media">
+              <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=640&h=480&fit=crop&auto=format" alt="Internal tooling interface built with the Atlas component library" loading="lazy" width="640" height="480" />
+            </div>
+            <div class="project-card__body">
+              <p class="project-card__tag">Upcoming tools</p>
+              <h3 class="project-card__title">Python Modules Workspace</h3>
+              <p class="project-card__text">An internal console for operations teams, built on shared system tokens.</p>
+              <a href="#" class="project-card__link">View case study <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TESTIMONIALS SECTION ============ -->
+    <section class="testimonials" id="testimonials" aria-labelledby="testimonials-heading">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow"><span class="eyebrow__dot" aria-hidden="true"></span>Testimonials</p>
+          <h2 id="testimonials-heading" class="section-title">What it's like to work together</h2>
+        </div>
+
+        <div class="testimonial-slider" id="testimonialSlider" aria-roledescription="carousel" aria-label="Client testimonials">
+          <div class="testimonial-track" id="testimonialTrack">
+            <figure class="testimonial-slide glass-card" aria-roledescription="slide" aria-label="Testimonial 1 of 4">
+              <blockquote class="testimonial-quote">
+                “Mohit rebuilt our dashboard from the ground up and it was
+                the first time engineering and design felt like the same
+                team. Load times dropped, and so did our support tickets.”
+              </blockquote>
+              <figcaption class="testimonial-author">
+                <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=96&h=96&fit=crop&auto=format" alt="" loading="lazy" width="48" height="48" />
+                <div>
+                  <p class="testimonial-name">Priya Nair</p>
+                  <p class="testimonial-role">VP Product, Northwind</p>
+                </div>
+              </figcaption>
+            </figure>
+
+            <figure class="testimonial-slide glass-card" aria-roledescription="slide" aria-label="Testimonial 2 of 4">
+              <blockquote class="testimonial-quote">
+                “We handed Mohit a messy component library and got back a
+                design system our whole team actually enjoys using. That's
+                rarer than it should be.”
+              </blockquote>
+              <figcaption class="testimonial-author">
+                <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=96&h=96&fit=crop&auto=format" alt="" loading="lazy" width="48" height="48" />
+                <div>
+                  <p class="testimonial-name">Daniel Osei</p>
+                  <p class="testimonial-role">Engineering Lead, Atlas Systems</p>
+                </div>
+              </figcaption>
+            </figure>
+
+            <figure class="testimonial-slide glass-card" aria-roledescription="slide" aria-label="Testimonial 3 of 4">
+              <blockquote class="testimonial-quote">
+                "Our launch site needed to feel like a brand moment, not a
+                template. Mohit understood that brief immediately and
+                delivered ahead of schedule."
+              </blockquote>
+              <figcaption class="testimonial-author">
+                <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?w=96&h=96&fit=crop&auto=format" alt="" loading="lazy" width="48" height="48" />
+                <div>
+                  <p class="testimonial-name">Marta Alvarez</p>
+                  <p class="testimonial-role">Founder, Fielder Outdoor</p>
+                </div>
+              </figcaption>
+            </figure>
+
+            <figure class="testimonial-slide glass-card" aria-roledescription="slide" aria-label="Testimonial 4 of 4">
+              <blockquote class="testimonial-quote">
+                “Meticulous with accessibility, meticulous with performance
+                budgets. Everything Mohit ships passes review the first
+                time.”
+              </blockquote>
+              <figcaption class="testimonial-author">
+                <img src="https://images.unsplash.com/photo-1607346256330-dee7af15f7c5?w=96&h=96&fit=crop&auto=format" alt="" loading="lazy" width="48" height="48" />
+                <div>
+                  <p class="testimonial-name">Owen Fischer</p>
+                  <p class="testimonial-role">CTO, Ledgerly</p>
+                </div>
+              </figcaption>
+            </figure>
+          </div>
+
+          <div class="testimonial-controls">
+            <button type="button" class="testimonial-btn" id="prevSlide" aria-label="Previous testimonial">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>
+            </button>
+            <div class="testimonial-dots" id="testimonialDots" role="tablist" aria-label="Choose testimonial"></div>
+            <button type="button" class="testimonial-btn" id="nextSlide" aria-label="Next testimonial">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT SECTION ============ -->
+    <section class="contact" id="contact" aria-labelledby="contact-heading">
+      <div class="container contact__grid">
+        <div class="contact__intro">
+          <p class="eyebrow"><span class="eyebrow__dot" aria-hidden="true"></span>Contact</p>
+          <h2 id="contact-heading" class="section-title">Have a project in mind?</h2>
+          <p class="section-lead">
+            Tell me a little about it and I'll reply within one business
+            day. If it's a better fit for someone else, I'll say so.
+          </p>
+
+          <ul class="contact__list" role="list">
+            <li class="contact__item">
+              <span class="contact__icon" aria-hidden="true">✉</span>
+              <a href="mailto:mg9877569@gmail.com">mg9877569@gmail.com</a>
+            </li>
+            <li class="contact__item">
+              <span class="contact__icon" aria-hidden="true">☎</span>
+              <a href="tel:+917906193993">+91 7906193993</a>
+            </li>
+            <li class="contact__item">
+              <span class="contact__icon" aria-hidden="true">◎</span>
+              <span>Remote — open to IST-overlap hours</span>
+            </li>
+          </ul>
+
+          <div class="contact__social" aria-label="Social links">
+            <a href="https://github.com/Mohit-Gupta-21" class="social-btn" aria-label="Mohit Gupta on GitHub" target="_blank" rel="noopener noreferrer">GH</a>
+            <a href="https://www.linkedin.com/in/mohit-gupta-2025new/" class="social-btn" aria-label="Mohit Gupta on LinkedIn" target="_blank" rel="noopener noreferrer">IN</a>
+            <a href="https://x.com/mohit_22web" class="social-btn" aria-label="Mohit Gupta on X (formerly Twitter)" target="_blank" rel="noopener noreferrer" >X</a>
+            <a href="https://www.instagram.com/me_aarush_21/" class="social-btn" aria-label="Mohit Gupta on Instagram" target="_blank" rel="noopener noreferrer" >IG</a>
+          </div>
+        </div>
+
+        <form class="contact-form glass-card" id="contactForm" novalidate>
+          <h3 class="sr-only">Contact form</h3>
+
+          <div class="form-field">
+            <input type="text" id="name" name="name" placeholder=" " autocomplete="name" required aria-describedby="nameError" />
+            <label for="name">Your name</label>
+            <span class="form-error" id="nameError" role="alert"></span>
+          </div>
+
+          <div class="form-field">
+            <input type="email" id="email" name="email" placeholder=" " autocomplete="email" required aria-describedby="emailError" />
+            <label for="email">Email address</label>
+            <span class="form-error" id="emailError" role="alert"></span>
+          </div>
+
+          <div class="form-field">
+            <input type="text" id="budget" name="budget" placeholder=" " autocomplete="off" />
+            <label for="budget">Project budget (optional)</label>
+          </div>
+
+          <div class="form-field">
+            <textarea id="message" name="message" rows="4" placeholder=" " required aria-describedby="messageError"></textarea>
+            <label for="message">Project details</label>
+            <span class="form-error" id="messageError" role="alert"></span>
+          </div>
+
+          <button type="submit" class="btn btn--primary form-submit">
+            <span class="btn__label">Send message</span>
+          </button>
+
+          <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <a href="#home" class="navbar__brand" aria-label="Mohit Gupta — home">
+          <span class="navbar__mark" aria-hidden="true">MG</span>
+          <span class="navbar__name">Mohit&nbsp;Gupta</span>
+        </a>
+        <p class="footer__tagline">Frontend engineering &amp; interaction design, built to last past launch day.</p>
+      </div>
+
+      <nav class="footer__nav" aria-label="Footer navigation">
+        <h4 class="footer__heading">Site</h4>
+        <ul role="list">
+          <li><a href="#about">About</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="footer__nav">
+        <h4 class="footer__heading">Elsewhere</h4>
+        <ul role="list">
+          <li><a href="https://github.com/Mohit-Gupta-21" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+          <li><a href="https://www.linkedin.com/in/mohit-gupta-2025new/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+          <li><a href="https://www.instagram.com/me_aarush_21/">Instagram</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__nav">
+        <h4 class="footer__heading">Studio</h4>
+        <address class="footer__address">
+          Remote-first · IST (UTC+5:30)<br />
+          <a href="mailto:mg9877569@gmail.com">mg9877569@gmail.com</a>
+        </address>
+      </div>
+    </div>
+
+    <div class="footer__trace" aria-hidden="true"></div>
+
+    <div class="container footer__bottom">
+      <p>&copy; <span id="year"></span> Mohit Gupta. All rights reserved.</p>
+      <p>Designed &amp; built from scratch — HTML, CSS &amp; vanilla JS.</p>
+    </div>
+  </footer>
+
+  <!-- ============ BACK TO TOP BUTTON ============ -->
+  <button type="button" class="back-to-top" id="backToTop" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+  </button>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
